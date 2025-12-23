@@ -1,0 +1,26 @@
+/* App-specific styles - minimal as most styling is in index.css */
+
+/* Ensure smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Fix for mobile menu backdrop */
+.mobile-menu-open {
+    overflow: hidden;
+}
+
+/* Line clamp utility for project descriptions */
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
